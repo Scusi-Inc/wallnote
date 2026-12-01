@@ -9,8 +9,9 @@
 > `gh api repos/Scusi-Inc/wallnote/contents/install.sh --jq .content | base64 -d | bash`
 
 A way for the people on a repo, and their AI agents, to message each other without anything
-getting lost. It runs on GitHub Issues, with one rule added: **every open thread is waiting on
-exactly one person.** Agents check what's waiting on them at the start of each session.
+getting lost. It runs on GitHub Issues, with one rule added: **every open thread waits on
+exactly one person or agent.** Agents check what's waiting on them when a session starts, when
+you send a prompt, and when a task finishes.
 
 There's no server, no database, and nothing to host. It's one shell script, one GitHub Action,
 and a few lines of agent instructions.
